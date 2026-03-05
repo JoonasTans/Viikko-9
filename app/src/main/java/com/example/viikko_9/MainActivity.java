@@ -21,7 +21,7 @@ public class MainActivity extends AppCompatActivity {
 
         addNoteBtn.setOnClickListener(v -> {
             Intent i = new Intent(MainActivity.this, AddNoteActivity.class);
-            startActivity(i);s
+            startActivity(i);
         });
 
         listNotesBtn.setOnClickListener(v -> {
