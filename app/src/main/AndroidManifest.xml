@@ -12,13 +12,10 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Viikko9">
         <activity
-            android:name=".ItemNoteActivity"
+            android:name=".AddNoteActivity"
             android:exported="false" />
         <activity
-            android:name=".ListNotesActivity2"
-            android:exported="false" />
-        <activity
-            android:name=".AddNoteActivity2"
+            android:name=".ListNotesActivity"
             android:exported="false" />
         <activity
             android:name=".MainActivity"
