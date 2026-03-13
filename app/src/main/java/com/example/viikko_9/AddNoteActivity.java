@@ -11,6 +11,8 @@ public class AddNoteActivity extends AppCompatActivity {
 
     private EditText titleEdit;
     private EditText contentEdit;
+
+
     private Button addNoteButton;
 
     @Override
